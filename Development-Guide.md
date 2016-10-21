@@ -15,4 +15,8 @@ A good [tutorial](http://www.liaoxuefeng.com/wiki/0013739516305929606dd183612485
 #### Issues
 To make the best use of issues, we'd better set up them to be solved within a week.
 
-### Coding Style
+### Development Environment
+#### IDE
+Recommended IDE is [Intellij IDEA](https://www.jetbrains.com/idea/).
+#### Dependency Management
+[Maven](https://maven.apache.org) is used as dependency management tool in this project.
