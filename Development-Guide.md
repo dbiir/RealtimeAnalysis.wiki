@@ -13,5 +13,6 @@ Branch `hive-connector` is already created for [Hive Connector](https://github.c
 A good [tutorial](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000) for us.
 
 #### Issues
+To make the best use of issues, we'd better set up them to be solved within a week.
 
 ### Coding Style
