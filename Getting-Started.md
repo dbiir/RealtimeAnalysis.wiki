@@ -3,6 +3,8 @@
 `Hadoop` is deployed on `10018` ~ `10024` and `10026`, resides in `/opt/` directory, and the version is `2.6.3`.
 
 #### Hive
+`Hive` is currently deployed on `10014`, located in `/usr/` directory, and the version is `2.1.0`.
+
 #### Presto
 
 ### Deployment
