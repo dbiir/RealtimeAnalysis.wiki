@@ -15,5 +15,10 @@
 `Meta Server` is placed on `10011`, and is under `/opt/` directory. Currently using `Postgres v9.5.3`.
 
 ### Deployment
+Download [releases](https://github.com/dbiir/RealTimeAnalysis/releases), and unzip. Copy the folder to destined cluster, and specify hostname of machines running `Loader` in `loaders` file, then run `./sbin/deploy.sh`, which will distribute needed files to all loader machines.
 
 ### Running
+1. Running Loader
+[Edit config file](Configuration). Run `./sbin/start-loaders.sh`, and all loaders will start in background. Check `running` file will see running logs.
+2. Running LoaderClient
+[Edit config file](Configuration). Run `./sbin/loaderClient-daemon.sh $1 $2 $3 $4 $5`.
