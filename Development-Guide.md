@@ -1,6 +1,6 @@
 ### Project Management
 #### Setup Git
-[Reference](https://help.github.com/articles/set-up-git/)
+[Reference](https://help.github.com/articles/set-up-git/) from github help.
 
 #### Branches
 Currently, the project has two branches: `master` and `hive-connector`. `master` is mainly used for **merging** and **releasing**. Other branches will merge into `master` once done.
@@ -10,6 +10,8 @@ Namely, we'd better not develop directly on `master`, instead, create a new bran
 Branch `hive-connector` is already created for [Hive Connector](https://github.com/dbiir/RealTimeAnalysis/milestone/1) sub project.
 
 #### Pull and Push
+A good [tutorial](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000) for us.
+
 #### Issues
 
 ### Coding Style
