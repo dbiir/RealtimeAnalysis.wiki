@@ -9,8 +9,10 @@
 `Presto` cluster includes `10014`, `10015`, `10017`, `10025`, `10027` ~ `10030`, and currently used version is `0.147`. `Presto` resides in `/home/cym/` directory.
 
 #### Kafka
+`Kafka` cluster consists of `10011` ~ `10013`, and is located in `/opt` directory. Current used version is `0.9.0.1`.
 
 #### Meta Server
+`Meta Server` is placed on `10011`, and is under `/opt/` directory. Currently using `Postgres v9.5.3`.
 
 ### Deployment
 
