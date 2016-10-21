@@ -1,5 +1,6 @@
 ### Project Management
 #### Setup Git
+[Reference](https://help.github.com/articles/set-up-git/)
 
 #### Branches
 Currently, the project has two branches: `master` and `hive-connector`. `master` is mainly used for **merging** and **releasing**. Other branches will merge into `master` once done.
