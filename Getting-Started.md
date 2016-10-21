@@ -21,4 +21,4 @@ Download [releases](https://github.com/dbiir/RealTimeAnalysis/releases), and unz
 1. Running Loader
 [Edit config file](Configuration). Run `./sbin/start-loaders.sh`, and all loaders will start in background. Check `running` file will see running logs.
 2. Running LoaderClient
-[Edit config file](Configuration). Run `./sbin/loaderClient-daemon.sh $1 $2 $3 $4 $5`.
+[Edit config file](Configuration). Run `./sbin/loaderClient-daemon.sh $basefile $topic $speed $recordlen $sf`.
