@@ -20,3 +20,5 @@ To make the best use of issues, we'd better set up them to be solved within a we
 Recommended IDE is [Intellij IDEA](https://www.jetbrains.com/idea/).
 #### Build Manager
 [Maven](https://maven.apache.org) is used as build manager tool in this project.
+#### Language
+Java is the main development language. And `java 1.8.0_x` is a must.
