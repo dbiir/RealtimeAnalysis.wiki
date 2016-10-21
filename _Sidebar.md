@@ -1,3 +1,3 @@
 ### Blackboard
 
-Important news to be notice goes here!
+Important news to be noticed goes here!
