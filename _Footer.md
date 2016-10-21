@@ -1,1 +1,1 @@
-Developed by DBIIR Big Data Team.
+Developed and maintained by DBIIR Big Data Team.
