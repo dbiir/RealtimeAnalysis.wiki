@@ -2,7 +2,7 @@
 #### Setup Git
 
 #### Branches
-Currently, the project has two branches: `master` and `hive-connector`. `master` is used for **release**, and other branches will merge into `master` once done.
+Currently, the project has two branches: `master` and `hive-connector`. `master` is mainly used for **merging** and **releasing**. Other branches will merge into `master` once done.
 
 Namely, we'd better not develop directly on `master`, instead, create a new branch for each sub-project, and merge into `master` constantly.
 
