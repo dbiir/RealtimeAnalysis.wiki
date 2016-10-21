@@ -18,5 +18,5 @@ To make the best use of issues, we'd better set up them to be solved within a we
 ### Development Environment
 #### IDE
 Recommended IDE is [Intellij IDEA](https://www.jetbrains.com/idea/).
-#### Dependency Management
-[Maven](https://maven.apache.org) is used as dependency management tool in this project.
+#### Build Manager
+[Maven](https://maven.apache.org) is used as build manager tool in this project.
