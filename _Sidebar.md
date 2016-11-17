@@ -5,5 +5,6 @@
 * [Getting Started](Getting Started)
 * [Configuration](Configuration)
 * [Architecture](Architecture)
+* [Presto Internals](Presto Internals)
 * [Feature List](Feature List)
 * [FAQs](FAQs)
